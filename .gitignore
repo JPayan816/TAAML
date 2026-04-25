@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+# JSON files if they are just data results (optional, but good to keep small)
+# base_conocimiento_*.json
+# celsia_chunks_ia.json
