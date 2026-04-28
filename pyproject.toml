@@ -1,0 +1,13 @@
+[project]
+name = "taaml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "google-genai>=1.73.1",
+    "ollama>=0.6.1",
+    "requests>=2.33.1",
+    "streamlit>=1.56.0",
+]
